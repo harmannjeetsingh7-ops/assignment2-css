@@ -1,3 +1,57 @@
 @charset "utf-8";
 
-/* Custom website styles */
+/* Page sections */
+
+section {
+    padding: 30px;
+}
+
+/* Navigation */
+
+nav {
+    background-color: #101827;
+}
+
+/* Book cover */
+
+#home img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+/* Author photograph */
+
+#author img {
+    width: 100%;
+    max-width: 250px;
+    height: auto;
+}
+
+/* Book reviews */
+
+#reviews h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+#reviews article {
+    padding: 20px;
+    background-color: #f8f3e8;
+    border: 1px solid #d4b568;
+}
+
+#reviews h3 {
+    font-size: 20px;
+}
+
+#reviews article p {
+    font-style: italic;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
