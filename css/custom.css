@@ -1,57 +1,354 @@
+
 @charset "utf-8";
 
-/* Page sections */
+/* Custom font */
 
-section {
-    padding: 30px;
+@font-face {
+    font-family: "Cinzel Decorative";
+    src: url("fonts/CinzelDecorative-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Light theme */
+
+:root {
+    --page-bg: #f4e8cf;
+    --page-text: #21132e;
+    --surface: #f8f3e8;
+    --accent: #d4b568;
+    --heading: #21132e;
+}
+
+/* Dark theme */
+
+[data-bs-theme="dark"] {
+    --page-bg: #101827;
+    --page-text: #f4e8cf;
+    --surface: #21132e;
+    --heading: #d4b568;
+}
+
+/* General styles */
+
+body {
+    background-color: var(--page-bg);
+    color: var(--page-text);
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+main > section {
+    padding: 25px;
+    margin: 25px 0;
+}
+
+h1, h2, h3 {
+    font-family: "Cinzel Decorative", Georgia, serif;
+    color: var(--heading);
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
 }
 
 /* Navigation */
 
-nav {
+.navbar {
     background-color: #101827;
+    padding: 15px;
+    border-bottom: 2px solid var(--accent);
 }
 
-/* Book cover */
-
-#home img {
-    width: 100%;
-    max-width: 350px;
-    height: auto;
+.navbar-brand {
+    font-family: "Cinzel Decorative", Georgia, serif;
+    color: var(--accent);
 }
 
-/* Author photograph */
+nav .nav-link {
+    color: #f4e8cf;
+}
+
+nav .nav-link:hover,
+.navbar-brand:hover {
+    color: #ffffff;
+}
+
+/* Book introduction */
+
+#home {
+    background-color: #21132e;
+    color: #f4e8cf;
+    border: 2px solid var(--accent);
+    text-align: center;
+}
+
+#home h1 {
+    color: var(--accent);
+    font-size: 26px;
+    text-shadow: 2px 2px 4px #000;
+}
+
+#home h2 {
+    color: #f4e8cf;
+    font-size: 22px;
+}
+
+#book-art img {
+    width: 250px;
+    border: 2px solid var(--accent);
+    box-shadow: 4px 4px 15px #000;
+    margin-bottom: 20px;
+}
+
+#book-intro {
+    padding: 25px;
+    background-color: rgba(33, 19, 46, 0.9);
+}
+
+/* Buttons */
+
+.btn-warning {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: #21132e;
+}
+
+.btn-warning:hover {
+    background-color: #f4e8cf;
+    color: #21132e;
+    border-color: var(--accent);
+}
+
+[data-bs-theme="dark"] .btn-outline-dark {
+    color: var(--page-text);
+    border-color: var(--accent);
+}
+
+/* Story and author */
+
+#story, #author {
+    background-color: var(--surface);
+}
+
+#story {
+    border-left: 4px solid var(--accent);
+}
+
+#author {
+    text-align: center;
+}
 
 #author img {
-    width: 100%;
-    max-width: 250px;
-    height: auto;
+    width: 250px;
+    border: 2px solid var(--accent);
+    margin-bottom: 20px;
 }
 
-/* Book reviews */
+/* Reviews */
 
-#reviews h2 {
+#reviews {
     text-align: center;
-    margin-bottom: 25px;
 }
 
-#reviews article {
-    padding: 20px;
-    background-color: #f8f3e8;
-    border: 1px solid #d4b568;
+.review {
+    background-color: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 5px;
+    padding: 25px;
+    margin-bottom: 20px;
+    min-height: 220px;
 }
 
-#reviews h3 {
-    font-size: 20px;
-}
-
-#reviews article p {
+.review p {
     font-style: italic;
 }
 
+.review h3 {
+    font-size: 18px;
+}
+
+.review hr {
+    border-color: var(--accent);
+}
+
+/* Carousel */
+
+#collection {
+    text-align: center;
+}
+
+#carouselBooks {
+    background-color: #21132e;
+    color: #f4e8cf;
+    border: 2px solid var(--accent);
+    padding: 25px;
+}
+
+#carouselBooks img {
+    max-width: 180px;
+    margin: auto;
+    box-shadow: 4px 4px 15px #000;
+}
+
+#carouselBooks figcaption {
+    background-color: #21132e;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+#carouselBooks h3 {
+    color: var(--accent);
+    font-size: 22px;
+}
+
+/* Accordion */
+
+.accordion-item {
+    border-color: var(--accent);
+}
+
+.accordion-button {
+    background-color: #f4e8cf;
+    color: #21132e;
+}
+
+.accordion-body {
+    background-color: var(--surface);
+    color: var(--page-text);
+}
+
+/* Information tabs */
+
+#information .nav-link {
+    color: var(--page-text);
+}
+
+#information .nav-link.active {
+    background-color: #21132e;
+    color: var(--accent);
+}
+
+.tab-content {
+    background-color: var(--surface);
+    border: 1px solid var(--accent);
+    padding: 20px;
+}
+
+/* Book facts */
+
+#facts {
+    background-color: #21132e;
+    color: #f4e8cf;
+    text-align: center;
+    border: 2px solid var(--accent);
+}
+
+#facts h2,
+#facts h3 {
+    color: var(--accent);
+}
+
+#facts h3 {
+    font-size: 36px;
+}
+
+#facts article {
+    padding: 20px;
+    border: 1px solid var(--accent);
+}
+
+/* Purchase modal */
+
+.modal-header {
+    background-color: #21132e;
+}
+
+.modal-title {
+    color: var(--accent);
+    font-size: 24px;
+}
+
+.modal-header .btn-close {
+    background-color: #f4e8cf;
+}
+
+.modal-body input,
+.modal-body select {
+    margin-bottom: 15px;
+}
 /* Footer */
 
 footer {
+    background-color: #21132e;
+    color: #f4e8cf;
     text-align: center;
-    padding: 20px;
+    border-top: 2px solid var(--accent);
+    padding: 25px;
+}
+
+/* Larger screens */
+
+@media screen and (min-width: 768px) {
+
+    main > section {
+        padding: 40px 30px;
+    }
+
+    #home, #author {
+        text-align: left;
+    }
+
+    #home h1 {
+        font-size: 36px;
+    }
+
+    #book-art {
+        text-align: center;
+    }
+
+    #book-art img {
+        width: 350px;
+    }
+
+    #carouselBooks img {
+        max-width: 250px;
+    }
+}
+/* Review hover effect */
+
+.review {
+    transition-property: transform;
+    transition-duration: 0.3s;
+}
+
+.review:hover {
+    transform: translateY(-5px);
+}
+
+/* Button transition */
+
+.btn-warning {
+    transition-property: background-color;
+    transition-duration: 0.3s;
+}
+
+/* Navigation transition */
+
+nav .nav-link {
+    transition-property: color;
+    transition-duration: 0.3s;
+}
+
+/* Theme transition */
+
+body {
+    transition-property: background-color, color;
+    transition-duration: 0.5s;
 }

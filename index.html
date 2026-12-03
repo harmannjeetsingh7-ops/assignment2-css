@@ -1,33 +1,28 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="light">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <title>The Wizarding Library</title>
 
-        <!-- Bootstrap CSS -->
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link href="css/custom.css" rel="stylesheet">
+<!-- Stylesheets -->
+         <link href="css/bootstrap.min.css" rel="stylesheet">
+         <link href="css/custom.css" rel="stylesheet">
     </head>
     <body>
         <div class="container">
             <header>
-                <!-- Navigation -->
-                <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-                    <a href="#home" class="navbar-brand ms-1">Wizarding Library</a>
+<!-- Navigation -->
+                <nav class="navbar navbar-expand-lg navbar-dark">
+                    <a class="navbar-brand" href="#home">Wizarding Library</a>
 
-                    <button class="navbar-toggler" type="button"
-                        data-bs-target="#navbarNav"
-                        data-bs-toggle="collapse"
-                        aria-controls="navbarNav"
-                        aria-expanded="false"
-                        aria-label="Toggle navigation">
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon"></span>
                     </button>
 
-                    <div id="navbarNav" class="collapse navbar-collapse">
-                        <ul class="navbar-nav">
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav me-auto">
                             <li class="nav-item">
                                 <a class="nav-link" href="#home">Home</a>
                             </li>
@@ -46,125 +41,423 @@
                             <li class="nav-item">
                                 <a class="nav-link" href="#hogwarts">Hogwarts</a>
                             </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#information">Book Info</a>
+                            </li>
                         </ul>
+
+<!-- Theme button -->
+                        <button type="button" id="themeButton" class="btn btn-outline-light">
+                            Dark Mode
+                        </button>
                     </div>
                 </nav>
             </header>
 
             <main>
-                <!-- Book cover and introduction -->
-                <section id="home" class="row">
-                    <article class="col-12 col-md-6">
-                        <img src="img/bookcover.jpg"
-                            alt="Harry Potter and the Philosopher's Stone book cover">
-                    </article>
+                <!-- Book introduction -->
+                <section id="home">
+                    <div class="row align-items-center">
+                        <article class="col-12 col-md-6" id="book-art">
+                            <img src="img/bookcover.jpg" alt="Harry Potter book cover">
+                        </article>
 
-                    <article class="col-12 col-md-6">
-                        <p>Where the Magic Begins</p>
-                        <h1>Harry Potter and the Philosopher's Stone</h1>
-                        <h2>By J.K. Rowling</h2>
-                        <p>Enter a magical world of friendship, adventure and mystery.</p>
+                        <article class="col-12 col-md-6" id="book-intro">
+                            <p>Where the Magic Begins</p>
+                            <h1>Harry Potter and the Philosopher's Stone</h1>
+                            <h2>By J.K. Rowling</h2>
+                            <p>Enter a magical world of friendship, adventure and mystery.</p>
 
-                        <button type="button" class="btn btn-warning">
-                            Buy Now
-                        </button>
-                    </article>
-                </section><!-- .row -->
+                            <button type="button" class="btn btn-warning" data-bs-toggle="modal" data-bs-target="#buyModal">
+                                Buy Now
+                            </button>
+                        </article>
+                    </div>
+                </section>
 
-                <!-- Book synopsis -->
+<!-- Book facts -->
+            <section id="facts">
+                <h2>Beyond the Magic</h2>
+
+            <div class="row">
+                <article class="col-12 col-md-4">
+                <h3>1997</h3>
+             <p>First Published</p>
+            </article>
+
+        <article class="col-12 col-md-4">
+            <h3>7</h3>
+            <p>Books in the Series</p>
+        </article>
+
+        <article class="col-12 col-md-4">
+            <h3>4</h3>
+            <p>Hogwarts Houses</p>
+        </article>
+    </div>
+</section>
+
+<!-- Story -->
                 <section id="story">
                     <h2>About the Story</h2>
 
-                    <p>Harry Potter is an ordinary boy living with his aunt,
-                        uncle and cousin. On his eleventh birthday, he discovers
-                        that he is a wizard and receives an invitation to study
-                        at Hogwarts School of Witchcraft and Wizardry.</p>
+                    <p>Harry Potter is an ordinary boy living with his aunt, uncle and cousin. On his eleventh birthday, he discovers that he is a wizard and receives an invitation to study at Hogwarts School of Witchcraft and Wizardry.</p>
 
-                    <p>At Hogwarts, Harry makes new friends, learns magic and
-                        discovers secrets about his past. Together with Ron and
-                        Hermione, he begins an exciting adventure filled with
-                        mystery, friendship and courage.</p>
+                    <p>At Hogwarts, Harry makes new friends, learns magic and discovers secrets about his past. Together with Ron and Hermione, he begins an adventure filled with mystery, friendship and courage.</p>
                 </section>
 
-                <!-- Author information -->
-                <section id="author" class="row">
-                    <article class="col-12 col-md-4">
-                        <img src="img/author.jpg" alt="J.K. Rowling">
-                    </article>
+               
+<!-- Author -->
+<section id="author">
+    <div class="row align-items-center">
+        <article class="col-12 col-md-4">
+            <img src="img/author.jpg" alt="J.K. Rowling">
+        </article>
 
-                    <article class="col-12 col-md-8">
-                        <h2>Meet the Author</h2>
-                        <h3>J.K. Rowling</h3>
+                        <article class="col-12 col-md-8">
+                            <h2>Meet the Author</h2>
+                            <h3>J.K. Rowling</h3>
 
-                        <p>J.K. Rowling is a British author best known for
-                            writing the Harry Potter series.</p>
+                            <p>J.K. Rowling is a British author best known for writing the Harry Potter series.</p>
 
-                        <p>Her first Harry Potter book was published in 1997.
-                            Her imaginative stories introduced millions of
-                            readers to the magical world of Hogwarts.</p>
+                            <p>Her first Harry Potter book was published in 1997. Her stories introduced millions of readers to the magical world of Hogwarts.</p>
 
-                        <a href="https://www.jkrowling.com/"
-                            class="btn btn-outline-dark">
-                            Learn More
-                        </a>
-                    </article>
-                </section>
-
-                <!-- Book reviews -->
-                <section id="reviews">
-                    <h2>What the Critics Say</h2>
-
-                    <div class="row">
-                        <article class="col-12 col-md-4">
-                            <h3>The Guardian</h3>
-                            <p>The book was praised for its imaginative
-                                storytelling and clever sense of humour.</p>
+                            <a href="https://www.jkrowling.com/" class="btn btn-outline-dark">
+                                Learn More
+                            </a>
                         </article>
-
-                        <article class="col-12 col-md-4">
-                            <h3>Sunday Telegraph</h3>
-                            <p>Recognized the Harry Potter books as an
-                                outstanding literary adventure.</p>
-                        </article>
-
-                        <article class="col-12 col-md-4">
-                            <h3>The Scotsman</h3>
-                            <p>Recognized the book's potential to become
-                                a literary classic.</p>
-                        </article>
-                    </div><!-- .row -->
-
-                    <p>Review sources:
-                        <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-philosophers-stone-9781408855652/">
-                            Bloomsbury
-                        </a>
-                        and
-                        <a href="https://en.wikipedia.org/wiki/Harry_Potter#Reception">
-                            Critical reception
-                        </a>
-                    </p>
+                    </div>
                 </section>
 
-                <!-- Collection -->
-                <section id="collection">
-                    <h2>Book Collection</h2>
-                    <p>Explore the Harry Potter book series.</p>
-                </section>
+               
+<!-- Reviews -->
+<section id="reviews">
+        <h2>Praise from the Critics</h2>
+        <p>Discover why readers fell in love with the magic.</p>
 
-                <!-- Hogwarts -->
+    <div class="row">
+
+        <article class="col-12 col-md-4">
+            <div class="review">
+                <p>"Teachers say a chapter can silence the most rowdy of classes".</p>
+                <hr>
+                <h3>The Guardian</h3>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4">
+            <div class="review">
+                <p>"One of the greatest literary adventures of modern times."</p>
+                <hr>
+                <h3>Sunday Telegraph</h3>
+            </div>
+        </article>
+
+        <article class="col-12 col-md-4">
+            <div class="review">
+                <p>"Spellbinding, enchanting, bewitching stuff."</p>
+                <hr>
+                <h3>Mirror</h3>
+            </div>
+        </article>
+
+        </div>
+
+        <p>Review source:
+        <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-philosophers-stone-9781408855652/">
+            Bloomsbury Publishing
+        </a>
+        </p>
+</section>
+
+<!-- Book carousel -->
+
+<section id="collection">
+    <h2>Explore the Magical Collection</h2>
+    <p>Discover all seven books in the Harry Potter series.</p>
+
+    <div id="carouselBooks" class="carousel slide">
+        <div class="carousel-inner">
+
+ <!-- Book 1 -->
+            <figure class="carousel-item active">
+                <img src="img/bookcover.jpg" class="d-block w-100" alt="Philosopher's Stone">
+                <figcaption>
+                    <h3>The Philosopher's Stone</h3>
+                    <p>Book 1</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-philosophers-stone-9781408855652/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+ <!-- Book 2 -->
+            <figure class="carousel-item">
+                <img src="img/book2.webp" class="d-block w-100" alt="Chamber of Secrets">
+                <figcaption>
+                    <h3>The Chamber of Secrets</h3>
+                    <p>Book 2</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-chamber-of-secrets-9781408855669/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+ <!-- Book 3 -->
+            <figure class="carousel-item">
+                <img src="img/book3.jpg" class="d-block w-100" alt="Prisoner of Azkaban">
+                <figcaption>
+                    <h3>The Prisoner of Azkaban</h3>
+                    <p>Book 3</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-prisoner-of-azkaban-9781408855676/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+ <!-- Book 4 -->
+            <figure class="carousel-item">
+                <img src="img/book4.jpg" class="d-block w-100" alt="Goblet of Fire">
+                <figcaption>
+                    <h3>The Goblet of Fire</h3>
+                    <p>Book 4</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-goblet-of-fire-9781408855683/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+ <!-- Book 5 -->
+            <figure class="carousel-item">
+                <img src="img/book5.jpg" class="d-block w-100" alt="Order of the Phoenix">
+                <figcaption>
+                    <h3>The Order of the Phoenix</h3>
+                    <p>Book 5</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-order-of-the-phoenix-9781408855690/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+<!-- Book 6 -->
+            <figure class="carousel-item">
+                <img src="img/book6.jpg" class="d-block w-100" alt="Half-Blood Prince">
+                <figcaption>
+                    <h3>The Half-Blood Prince</h3>
+                    <p>Book 6</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-halfblood-prince-9781408855706/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+ <!-- Book 7 -->
+            <figure class="carousel-item">
+                <img src="img/book7.jpg" class="d-block w-100" alt="Deathly Hallows">
+                <figcaption>
+                    <h3>The Deathly Hallows</h3>
+                    <p>Book 7</p>
+                    <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-deathly-hallows-9781408855713/" class="btn btn-warning">View Book</a>
+                </figcaption>
+            </figure>
+
+        </div>
+
+<!-- Carousel controls -->
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselBooks" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselBooks" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+</section>
+
+
+<!-- Hogwarts accordion -->
                 <section id="hogwarts">
-                    <h2>Hogwarts Houses</h2>
-                    <p>Discover the four magical houses.</p>
+                    <h2>Discover the Hogwarts Houses</h2>
+                    <p>Explore the four magical houses of Hogwarts.</p>
+
+                    <div class="accordion" id="accordion1">
+
+                        <section class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="false" aria-controls="collapse1">
+                                    Gryffindor
+                                </button>
+                            </h3>
+
+                            <div id="collapse1" class="accordion-collapse collapse" data-bs-parent="#accordion1">
+                                <div class="accordion-body">
+                                    <p>Known for courage, bravery and determination.</p>
+                                    <p>Colours: Red and gold.</p>
+                                    <p>Animal: Lion.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                                    Slytherin
+                                </button>
+                            </h3>
+
+                            <div id="collapse2" class="accordion-collapse collapse" data-bs-parent="#accordion1">
+                                <div class="accordion-body">
+                                    <p>Known for ambition and resourcefulness.</p>
+                                    <p>Colours: Green and silver.</p>
+                                    <p>Animal: Snake.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                                    Ravenclaw
+                                </button>
+                            </h3>
+
+                            <div id="collapse3" class="accordion-collapse collapse" data-bs-parent="#accordion1">
+                                <div class="accordion-body">
+                                    <p>Known for intelligence, wisdom and creativity.</p>
+                                    <p>Colours: Blue and bronze.</p>
+                                    <p>Animal: Eagle.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <section class="accordion-item">
+                            <h3 class="accordion-header">
+                                <button type="button" class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                                    Hufflepuff
+                                </button>
+                            </h3>
+
+                            <div id="collapse4" class="accordion-collapse collapse" data-bs-parent="#accordion1">
+                                <div class="accordion-body">
+                                    <p>Known for loyalty, patience and hard work.</p>
+                                    <p>Colours: Yellow and black.</p>
+                                    <p>Animal: Badger.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                    </div>
+                </section>
+
+ <!-- Information tabs -->
+                <section id="information">
+                    <h2>Book Information</h2>
+
+                    <div class="nav nav-tabs" role="tablist">
+                        <button type="button" class="nav-link active" id="details-tab" data-bs-toggle="tab" data-bs-target="#details" role="tab" aria-controls="details" aria-selected="true">
+                            Book Details
+                        </button>
+
+                        <button type="button" class="nav-link" id="publisher-tab" data-bs-toggle="tab" data-bs-target="#publisher" role="tab" aria-controls="publisher" aria-selected="false">
+                            Publisher
+                        </button>
+
+                        <button type="button" class="nav-link" id="editions-tab" data-bs-toggle="tab" data-bs-target="#editions" role="tab" aria-controls="editions" aria-selected="false">
+                            Editions
+                        </button>
+                    </div>
+
+                    <div class="tab-content">
+
+                        <article class="tab-pane active" id="details" role="tabpanel" aria-labelledby="details-tab">
+                            <h3>Book Details</h3>
+                            <p>Title: Harry Potter and the Philosopher's Stone</p>
+                            <p>Author: J.K. Rowling</p>
+                            <p>Published: 1997</p>
+                            <p>Genre: Fantasy</p>
+                        </article>
+
+                        <article class="tab-pane" id="publisher" role="tabpanel" aria-labelledby="publisher-tab">
+                            <h3>Publisher Information</h3>
+                            <p>Publisher: Bloomsbury Publishing</p>
+                            <p>Country: United Kingdom</p>
+
+                            <a href="https://www.bloomsbury.com/ca/harry-potter-and-the-philosophers-stone-9781408855652/" class="btn btn-outline-dark">
+                                Visit Publisher
+                            </a>
+                        </article>
+
+                        <article class="tab-pane" id="editions" role="tabpanel" aria-labelledby="editions-tab">
+                            <h3>Book Editions</h3>
+                            <ul>
+                                <li>Paperback</li>
+                                <li>Hardcover</li>
+                                <li>Illustrated Edition</li>
+                                <li>Adult Edition</li>
+                            </ul>
+                        </article>
+
+                    </div>
                 </section>
             </main>
 
+ <!-- Footer -->
             <footer>
-                <p>Copyright 2026 | The Wizarding Library</p>
+                <p>The Wizarding Library | 2026</p>
             </footer>
         </div>
 
-        <!-- Bootstrap JavaScript -->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-        <script src="js/custom.js"></script>
+ 
+<!-- Purchase modal -->
+
+<div class="modal fade" id="buyModal" tabindex="-1"
+    aria-labelledby="buyModalLabel" aria-hidden="true">
+
+    <div class="modal-dialog">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2 class="modal-title" id="buyModalLabel">
+                    Buy Your Copy
+                </h2>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal" aria-label="Close">
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <h3>Harry Potter and the Philosopher's Stone</h3>
+                <p>By J.K. Rowling</p>
+
+ <!-- Purchase form -->
+                <form action="https://www.bloomsbury.com/ca/harry-potter-and-the-philosophers-stone-9781408855652/" method="get">
+
+                    <label for="edition">Choose Edition</label>
+                    <select class="form-select" id="edition" required>
+                        <option>Paperback</option>
+                        <option>Hardcover</option>
+                        <option>Illustrated Edition</option>
+                    </select>
+
+                    <label for="quantity">Quantity</label>
+                    <input type="number" class="form-control"
+                        id="quantity" value="1" min="1" required>
+
+                    <p>This is a sample purchase form. Complete your purchase on the publisher's website.</p>
+
+                    <button type="submit" class="btn btn-warning">
+                        Continue to Publisher
+                    </button>
+
+                </form>
+            </div>
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary"
+                    data-bs-dismiss="modal">
+                    Close
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+
+<!-- Scripts -->
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/custom.js"></script>    
     </body>
 </html>
